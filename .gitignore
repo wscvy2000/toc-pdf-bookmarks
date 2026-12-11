@@ -1,0 +1,28 @@
+# 本地依赖，换电脑后按 README 重装
+work/.deps/
+__pycache__/
+*.pyc
+
+# 书籍文件：体积大且受版权保护，不入库
+源文件/*
+!源文件/.gitkeep
+目录txt/*
+!目录txt/.gitkeep
+
+# 运行产物与报告（报告含本机绝对路径）
+work/bookmark_report.json
+*.pdf.part
+*.pdf_带书签.pdf
+
+# 早期探索留下的中间文件
+work/*.json
+work/*.jpg
+work/*.png
+work/pages/
+work/ocr*/
+work/toc-*/
+work/*-toc/
+work/section-check/
+work/wall-*/
+work/old-roadbed-*/
+work/new-pdf-*/
